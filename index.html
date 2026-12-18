@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Study Planner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📚 Study Planner</h1>
+        <p class="sub">Plan your study sessions effectively</p>
+
+        <div class="card">
+            <div class="progress-text">
+                <span>Completion</span>
+                <span id="progressLabel">0%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="progress-text" style="margin-top:6px">
+                <span id="doneLabel">0 / 0 lessons</span>
+                <span id="daysLabel">0 days</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>⏱️ Duration</h2>
+            <div class="row">
+                <label>Number of days
+                    <input type="number" id="daysInput" min="1" max="90" value="7">
+                </label>
+                <label>Or target date
+                    <input type="date" id="dateInput">
+                </label>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📖 Subjects / Lessons</h2>
+            <div class="row" style="margin-bottom:10px">
+                <label>Subject name
+                    <input type="text" id="subjName" placeholder="e.g. Math">
+                </label>
+                <label>Lessons
+                    <input type="number" id="subjLessons" min="1" value="5">
+                </label>
+                <label>Difficulty
+                    <select id="subjDiff">
+                        <option value="1">Easy</option>
+                        <option value="2" selected>Medium</option>
+                        <option value="3">Hard</option>
+                    </select>
+                </label>
+                <button id="addSubjBtn" style="align-self:flex-end">+ Add</button>
+            </div>
+            <div id="subjList"></div>
+        </div>
+
+        <div class="card">
+            <h2>✅ Side tasks</h2>
+            <div class="row" style="margin-bottom:10px">
+                <label>Task name
+                    <input type="text" id="taskName" placeholder="e.g. Chem review">
+                </label>
+                <label>Priority
+                    <select id="taskPrio">
+                        <option value="1">1 - Normal</option>
+                        <option value="2" selected>2 - Important</option>
+                        <option value="3">3 - Urgent</option>
+                    </select>
+                </label>
+                <button id="addTaskBtn" style="align-self:flex-end">+ Add</button>
+            </div>
+            <div id="taskList"></div>
+        </div>
+
+        <!-- Plan -->
+        <div class="card">
+            <div class="section-title">
+                <h2 style="margin:0">🗓️ Plan</h2>
+                <button class="ghost" id="redistributeBtn">🔄 Redistribute</button>
+            </div>
+            <div id="planList"></div>
+        </div>
+    </div>
+</body>
+</html>
