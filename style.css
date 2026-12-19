@@ -118,3 +118,75 @@ button.danger {
 button.danger:hover {
     border-color: var(--red);
 }
+.progress-bar {
+    height: 10px;
+    background: var(--card2);
+    border-radius: 5px;
+    overflow: hidden;
+    margin: 8px 0;
+  }
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent), var(--green));
+    transition: width 0.3s;
+    border-radius: 5px;
+  }
+  .progress-text {
+    display: flex; justify-content: space-between;
+    font-size: 0.85rem; color: var(--muted);
+  }
+  .item {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 8px 10px;
+    background: var(--card2);
+    border-radius: 8px;
+    margin-bottom: 6px;
+    gap: 8px;
+  }
+  .item-info { flex: 1; min-width: 0; }
+  .item-name { font-weight: 500; }
+  .item-meta { font-size: 0.78rem; color: var(--muted); }
+  .item.done { opacity: 0.5; }
+  .item.done .item-name { text-decoration: line-through; }
+
+  .badge {
+    display: inline-block;
+    padding: 1px 8px;
+    border-radius: 10px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    margin-left: 4px;
+  }
+  .badge.d1 { background: #1f6f3f; color: #a4e3b7; }
+  .badge.d2 { background: #7a5c1a; color: #f0d78a; }
+  .badge.d3 { background: #7a2422; color: #f5a4a1; }
+  .badge.p1 { background: #1f4f7a; color: #a4d4f5; }
+  .badge.p2 { background: #7a5c1a; color: #f0d78a; }
+  .badge.p3 { background: #7a2422; color: #f5a4a1; }
+
+  /* ===== Day cards ===== */
+  .day-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 12px;
+  }
+  .day-header {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  .day-title { font-weight: 700; color: var(--accent); }
+  .day-empty { color: var(--muted); font-size: 0.85rem; font-style: italic; }
+  .empty {
+    color: var(--muted);
+    text-align: center;
+    padding: 20px;
+    font-style: italic;
+  }
+  .section-title {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 12px;
+  }
