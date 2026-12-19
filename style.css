@@ -1,0 +1,120 @@
+:root {
+    --bg: #0f1419;
+    --card: #000000;
+    --card2: #232d38;
+    --text: #e6edf3;
+    --muted: #8b98a5;
+    --accent: #4a9eff;
+    --green: #3fb950;
+    --red: #f85149;
+    --yellow: #d29922;
+    --border: #2d3743;
+}
+* { 
+    box-sizing: border-box; 
+    margin: 0;
+    padding: 0;
+}
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+    padding: 20px;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+h1 {
+    font-size: 1.6rem;
+    margin-bottom: 4px;
+}
+h2 {
+    font-size: 1.05rem;
+    margin-bottom: 12px;
+    color: var(--text);
+}
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.row {
+    display: flex; 
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 0.82rem;
+    color: var(--muted);
+    flex: 1;
+    min-width: 110px;
+}
+input, select {
+    background: var(--card2);
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 0.9rem;
+    font-family: inherit;
+    width: 100%;
+}
+input:focus, select:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+button {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    cursor: pointer;
+    transition: opacity 0.15s;
+    font-weight: 600;
+    white-space: nowrap;
+}
+button:hover {
+    opacity: 0.15s;
+}
+button{
+    opacity: 0.85;
+
+}
+button.ghost {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text);
+    font-weight: 400;
+}
+button.ghost:hover {
+    background: var(--card2);
+}
+button.small {
+    padding: 4px 12px;
+    font-size: 0.8rem;
+}
+button.done-btn {
+    background: var(--green);
+}
+button.danger {
+    background: transparent;
+    color: var(--red);
+    border: 1px solid transparent;
+    padding: 4px 8px;
+    font-size: 0.8rem;
+}
+button.danger:hover {
+    border-color: var(--red);
+}
